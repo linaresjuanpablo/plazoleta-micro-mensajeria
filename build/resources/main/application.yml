@@ -1,0 +1,22 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: ms-mensajeria
+  profiles:
+    active: local
+
+twilio:
+  account-sid: ${TWILIO_ACCOUNT_SID:ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+  auth-token: ${TWILIO_AUTH_TOKEN:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+  phone-number: ${TWILIO_PHONE_NUMBER:+1234567890}
+
+jwt:
+  secret: Z2FzdHJvcG9saXMtc2VjcmV0LWtleS1mb3Itand0LXZlcnktbG9uZy1zdHJpbmctMjAyNg==
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
